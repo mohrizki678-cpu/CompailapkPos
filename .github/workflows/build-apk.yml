@@ -15,7 +15,7 @@ jobs:
       # Hanya jika project diupload sebagai satu file zip (upload web HP tidak bisa bawa folder)
       - name: Extract project zip
         run: |
-          unzip -oq kasirpro-pos-github.zip -x ".github/*"
+          unzip -oq kasirpro-pos-new-github.zip -x ".github/*"
           ls -la
           ls app gradle
 
